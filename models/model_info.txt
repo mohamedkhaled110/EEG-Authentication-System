@@ -1,0 +1,7 @@
+Subjects: 109
+Training samples: 209239
+Validation samples: 52310
+Final accuracy: 0.9983
+Final val_accuracy: 0.9933
+Channels: ['Oz', 'T7', 'Cz']
+Window size: 160
